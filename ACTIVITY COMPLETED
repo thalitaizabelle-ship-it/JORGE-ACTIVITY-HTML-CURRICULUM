@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo de Thalita Izabelle Cunha dos Santos Silva</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #fff0f5;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #fce4ec;
+        }
+        .profile-photo {
+            width: 150px; /* Aumentei um pouco para melhor visualização */
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ffc1e3;
+        }
+        h1 {
+            margin-top: 10px;
+            margin-bottom: 5px;
+            color: #e91e63;
+        }
+        h2 {
+            color: #e91e63;
+            border-bottom: 2px solid #e91e63;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+        .contact-list {
+            list-style: none;
+            padding: 0;
+        }
+        .contact-list li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            justify-content: center; 
+        }
+        .contact-list .icon {
+            width: 46px;  
+            height: 56px;
+            margin-right: 12px;
+        }
+        a {
+            color: #e91e63;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        ul {
+            text-align: left;
+        }
+
+        @media (min-width: 600px) {
+            .contact-list li {
+                justify-content: flex-start; 
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header class="header">
+            <img src="WhatsApp Image 2025-09-04 at 20.36.29.jpeg" alt="Foto de Perfil" class="profile-photo">
+            <h1>Thalita Izabelle Cunha dos Santos Silva</h1>
+            <p>Comissária de Voo | Estudante de Análise e Desenvolvimento de Sistemas</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Sobre Mim</h2>
+                <p>
+                    Sou uma profissional dedicada e esforçada, com notável autodisciplina e grande facilidade para adquirir novos conhecimentos. Tenho um perfil proativo e organizado, sempre buscando aplicar minhas habilidades para alcançar os melhores resultados e contribuir de forma significativa para a equipe e os projetos em que me envolvo.
+                </p>
+            </section>
+
+            <section>
+                <h2>Contato</h2>
+                <ul class="contact-list">
+                    <li>
+                        <img src="whatsapp-logo-whatsapp-icon-whatsapp-transparent-free-png.webp" alt="Ícone WhatsApp" class="icon">
+                        <a href="https://wa.me/5583996152007" target="_blank">(83) 99615-2007</a>
+                    </li>
+                    <li>
+                        <img src="icone-gmail-logo.png" alt="Ícone Email" class="icon">
+                        <a href="mailto:thalitaizabelle@gmail.com">thalitaizabelle@gmail.com</a>
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Formação</h2>
+                <ul class="formacao-lista">
+                    <li>
+                        <strong>Uninassau (Paulista-PE)</strong><br>
+                        <em>Graduação em Análise e Desenvolvimento de Sistemas (ADS)</em><br>
+                        Cursando atualmente.
+                    </li>
+                    <li>
+                        <strong>NAV TREINAMENTOS (Recife-PE)</strong><br>
+                        <em>Curso de Formação de Comissário de Voo</em><br>
+                        Concluído em 2024.
+                    </li>
+                    <li>
+                        <strong>Lyceu Paraibano (João Pessoa-PB)</strong><br>
+                        <em>Ensino Médio Completo</em><br>
+                        Concluído em 2022.
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Outros Cursos e Certificações</h2>
+                <ul class="cursos-lista">
+                    <li>Atendimento Pré-Hospitalar (APH)</li>
+                    <li>Brigadista e Combate ao Fogo</li>
+                    <li>Certificado NR-12</li>
+                    <li>Introdução ao USOAP-CMA (Universal Safety Oversight Audit Programme)</li>
+                    <li>Prevenção ao Tráfico de Pessoas e Trabalho Escravo</li>
+                    <li>Conscientização em AVSEC (Aviation Security)</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Links e Redes Profissionais</h2>
+                <ul>
+                    <li><a href="https://www.linkedin.com/in/thalita-izabelle-cunha-48993b1ab/details/certifications/" target="_blank">LinkedIn</a></li>
+                    <li><a href="https://www.instagram.com/belleleeh_/" target="_blank">Instagram</a></li>
+                </ul>
+            </section>
+
+        </main>
+    </div>
+    
+</body>
+</html>
